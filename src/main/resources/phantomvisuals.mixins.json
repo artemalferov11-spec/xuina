@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "dev.phantom.visuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "GameRendererMixin",
+    "ClientWorldMixin",
+    "ClientPlayerMixin",
+    "EntityMixin",
+    "HeldItemRendererMixin",
+    "ItemEntityRendererMixin",
+    "LivingEntityMixin",
+    "MinecraftClientMixin",
+    "LivingEntityRendererMixin",
+    "MinecraftClientAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
